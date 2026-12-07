@@ -245,12 +245,13 @@ for i, (tag, ln) in enumerate(WIRE):
     col = i // 4
     row = i % 4
     x = 44 + col * 480
-    y = 874 + row * 22
+    y = 876 + row * 21
     ink(tag, x, y, AMBER, 2)
     ink(ln, x + span(tag, 2) + 14, y, MUTED, 2)
 
 # --- ticker ---------------------------------------------------------------
 slab(0, 984, W, H, (6, 9, 16))
+slab(0, 982, W, 984, CRIMSON)
 TICK = ("IRAN STRUCK 5 TANKERS IN HORMUZ", "F-16 DOWNED NEAR STRAIT, PILOT RESCUED",
         "GAMBIA AWAITS MARBLE VOTE RESULT", "HASAN EXECUTED IN TEXAS",
         "AI VENDORS FLAG ENCRYPTION FLAW", "BTC BELOW $42K", "DEC 7 2026")
